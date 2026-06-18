@@ -11,6 +11,12 @@ CREATE TABLE pessoas (
   nome     VARCHAR(100) NOT NULL,
   telefone VARCHAR(20)  NOT NULL
 );
+
+INSERT INTO pessoas (nome, telefone) VALUES
+  ('Gian', '55449960994'),
+  ('Joao',  '55449930994'),
+  ('Paulo', '55449960992');
+
 ```
 
 ## Variáveis de ambiente
