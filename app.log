@@ -11,3 +11,52 @@
 2026-06-16 21:44:21,743 - __main__ - INFO - Mensagem enviada para Joao com o telefone (5544992522907)
 2026-06-16 21:44:22,800 - __main__ - INFO - Mensagem enviada para Paulo com o telefone (5544938522907)
 2026-06-16 21:44:22,802 - __main__ - INFO - Concluido, 3/3 mensagens enviadas
+2026-06-17 21:48:01,911 - __main__ - INFO - Iniciando o app
+2026-06-17 21:48:01,915 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 21:48:05,588 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 21:48:07,047 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 21:48:08,505 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 21:48:09,797 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 21:48:09,799 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:02:11,853 - __main__ - INFO - Iniciando o app
+2026-06-17 22:02:11,856 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 22:02:15,135 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:02:16,148 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:02:17,134 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:02:18,105 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:02:18,107 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:04:18,183 - __main__ - INFO - Iniciando o app
+2026-06-17 22:04:18,187 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 22:04:21,566 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:04:22,676 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:04:23,690 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:04:24,727 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:04:24,729 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:06:06,193 - __main__ - INFO - Iniciando o app
+2026-06-17 22:06:06,196 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 22:06:08,599 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:06:09,619 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:06:10,594 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:06:11,560 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/5454F1CA732C5DE81FE7F430/send-text
+2026-06-17 22:06:11,563 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:08:02,112 - __main__ - INFO - Iniciando o app
+2026-06-17 22:08:02,115 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 22:08:04,489 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:08:05,496 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:08:06,460 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:08:07,410 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:08:07,411 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:13:12,594 - __main__ - INFO - Iniciando o app
+2026-06-17 22:13:12,598 - __main__ - INFO - Iniciando o envio das mensagens
+2026-06-17 22:13:16,277 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:13:17,300 - __main__ - ERROR - http 400 ao enviar para Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:18,308 - __main__ - ERROR - http 400 ao enviar para Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:19,297 - __main__ - ERROR - http 400 ao enviar para Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:19,299 - __main__ - INFO - Concluído, 0/3 mensagens enviadas
+2026-06-17 22:13:35,214 - __main__ - INFO - Iniciando o app
+2026-06-17 22:13:35,217 - __main__ - INFO - Inciaindo o envio das mensagens
+2026-06-17 22:13:37,887 - __main__ - INFO - 3 contato(s) encontrado(s)
+2026-06-17 22:13:39,002 - __main__ - ERROR - hhtp 400 ao enviar para o Gian com o telefone (5544998522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:40,085 - __main__ - ERROR - hhtp 400 ao enviar para o Joao com o telefone (5544992522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:41,153 - __main__ - ERROR - hhtp 400 ao enviar para o Paulo com o telefone (5544938522907): 400 Client Error: Bad Request for url: https://api.z-api.io/instances/3F4C05AAF101417295CA928AE099C221/token/2E0D341755FBB46028C27C26/send-text
+2026-06-17 22:13:41,155 - __main__ - INFO - Concluido, 0/3 mensagens enviadas
